@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Trip Planner</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <!-- Navbar -->
+        <nav class="navbar">
+            <div class="nav-right">
+                <a href="index.html">Home</a>
+                <a href="trip.html">Trip Plan</a>
+            </div>
+        </nav>
+
+        <div class="container">
+            <div class="header">
+                <h1>Trip Planner</h1>
+                <p>Explore destinations, view photos, and check the weather!</p>
+            </div>
+
+            <div class="destination-section">
+                <div class="search-bar">
+                    <input
+                        type="text"
+                        id="destinationInput"
+                        placeholder="Enter a destination (e.g., Paris)"
+                    />
+                    <button onclick="fetchDestinationInfo()">Search</button>
+                </div>
+                <div id="destinationInfo"></div>
+            </div>
+        </div>
+
+        <div class="objective-section">
+            <div class="video-wrapper">
+                <video autoplay muted loop playsinline>
+                    <source src="video/women.mp4" type="video/mp4" />
+                    Your browser does not support video.
+                </video>
+            </div>
+            <div class="objective-content">
+                <h2>🌍 Explore the World</h2>
+                <p>
+                    Our Trip Planner helps you discover the most beautiful and
+                    historic places worldwide, plan your itinerary, and make
+                    your journey unforgettable.
+                </p>
+            </div>
+        </div>
+
+        <div class="gallery-container" id="gallery-section">
+            <div class="loader" id="galleryLoader"></div>
+            <!-- loader added -->
+            <div class="marquee" id="marquee">
+                <div class="marquee-track" id="marquee-track">
+                    <div class="marquee-group" id="marquee-group"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="weather-section" id="weatherInfo">
+                <div class="loader" id="weatherLoader"></div>
+                <h2>Weather Information</h2>
+                <p id="weatherText">
+                    Enter a destination to see the weather forecast.
+                </p>
+                <div class="cloud-icon" id="cloudIcon">☀️</div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="hotels-section" id="hotelsSection">
+                <h2>Hotels</h2>
+                <div id="hotels" class="cards"></div>
+            </div>
+        </div>
+
+        <script src="env.js"></script>
+        <script src="script.js"></script>
+    </body>
+</html>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Trip Plan</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <!-- Navbar -->
+        <nav class="navbar">
+            <div class="nav-right">
+                <a href="index.html">Home</a>
+                <a href="trip.html">Trip Plan</a>
+            </div>
+        </nav>
+
+        <div class="container">
+            <div class="trip-header">
+                <h1>🗺 Plan Your Trip</h1>
+            </div>
+            <div class="search-bar" style="position: relative">
+                <input
+                    type="text"
+                    id="placeInput"
+                    placeholder="Enter a city (e.g., Paris)"
+                    autocomplete="off"
+                />
+                <button onclick="searchPlaces()">Search</button>
+                <ul id="suggestionList"></ul>
+                <!-- suggestions appear here -->
+            </div>
+        </div>
+
+        <div id="suggestions" class="cards"></div>
+
+        <h2>Your Trip Table</h2>
+        <table
+            id="tripTable"
+            border="1"
+            style="
+                width: 100%;
+                text-align: center;
+                background: #fff;
+                color: #000;
+                border-collapse: collapse;
+            "
+        >
+            <thead>
+                <tr>
+                    <th>Location</th>
+                    <th>Greater Area</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+
+        <button class="clear-btn" onclick="clearTrip()">Clear All</button>
+
+        <script src="env.js"></script>
+        <script src="trip.js"></script>
+    </body>
+</html>
